@@ -9,6 +9,7 @@ import { ConstruirPlanProyectoComponent } from './components/plan/construir-plan
 import { ConstruirPlanComponent } from './components/plan/construir-plan/construir-plan.component';
 import { CrearPlanComponent } from './components/plan/crear-plan/crear-plan.component';
 import { HabilitarReporteComponent } from './components/plan/habilitar-reporte/habilitar-reporte.component';
+import { HabilitarReporteIniciativasComponent } from './components/plan/habilitar-reporte-iniciativas/habilitar-reporte-iniciativas.component';
 import { GestionParametrosComponent } from './components/plan/gestion-parametros/gestion-parametros.component';
 // import { PlanAccionComponent } from './components/plan/plan-accion/plan-accion.component';
 import { GestionUsuariosComponent } from './components/plan/gestion-usuarios/gestion-usuarios.component';
@@ -39,6 +40,10 @@ const routes: Routes = [
   {
     path: 'habilitar-reporte',
     component: HabilitarReporteComponent,
+  },
+  {
+    path: 'habilitar-fechas-iniciativas',
+    component: HabilitarReporteIniciativasComponent,
   },
   {
     path: 'gestion-parametros',

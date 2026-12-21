@@ -1,0 +1,57 @@
+@use '../habilitar-reporte/inversion/inversion.component';
+
+:host {
+    display: block;
+    margin-top: 2%;
+}
+
+.titulo {
+    width: fit-content;
+    padding-right: 8px;
+}
+
+.textGuide {
+    box-sizing: border-box;
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 1%;
+    padding: 1%;
+    border: 1px solid var(--primary);
+    border-radius: 15px;
+    box-shadow: var(--primary) 3px 4px 0;
+    background-color: #ffff;
+    color: #0a0a0a;
+    font-size: 1.1em;
+    text-decoration: none;
+}
+
+.input-search {
+    width: 99%;
+    height: 30px;
+    border-radius: 5px;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    table-layout: fixed;
+}
+
+th, td {
+    text-align: center !important;
+    white-space: normal;
+    word-break: break-word;
+}
+
+/* styles.scss da width: 50vmax a las celdas */
+.table-responsive th.mat-mdc-header-cell,
+.table-responsive td.mat-mdc-cell {
+    width: auto;
+}
+
+mat-card-footer {
+    display: block;
+}

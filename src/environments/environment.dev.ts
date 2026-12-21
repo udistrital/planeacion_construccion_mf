@@ -13,6 +13,7 @@ export const environment = {
   apiUrl:"http://localhost:4206/",
   SECRET_KEY: 'MySecretKey',
   PLANES_CRUD: 'http://pruebasapi2.intranetoas.udistrital.edu.co:8523/',
+  PLANES_MID: 'http://pruebasapi2.intranetoas.udistrital.edu.co:8524/v1/',
   PLANES_FORMULACION_MID: 'http://pruebasapi2.intranetoas.udistrital.edu.co:8551/v1/',
   PLANES_SEGUIMIENTO_MID: 'http://pruebasapi3.intranetoas.udistrital.edu.co:8558/v1/',
   PLANES_ARBOL_MID: 'http://pruebasapi.intranetoas.udistrital.edu.co:8550/v1/',
