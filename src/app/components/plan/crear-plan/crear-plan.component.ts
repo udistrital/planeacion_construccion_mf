@@ -147,7 +147,7 @@ export class CrearPlanComponent implements OnInit {
   loadTipos() {
     this.request.get(environment.PLANES_CRUD, `tipo-plan`).subscribe((data: any) => {
       if (data) {
-        this.tipos = data.Data;
+        this.tipos = (data.Data || []).filter((tipo: any) => tipo.codigo_abreviacion != 'IPI_SP');
       }
     }, (error) => {
       Swal.fire({
