@@ -13,6 +13,7 @@ export const environment = {
     apiUrl:"http://localhost:4206/",
     SECRET_KEY: 'MySecretKey',
     PLANES_CRUD: 'https://autenticacion.portaloas.udistrital.edu.co/apioas/planes_crud/',
+    PLANES_MID: 'https://autenticacion.portaloas.udistrital.edu.co/apioas/planeacion_mid/v1/',
     PLANES_FORMULACION_MID: 'https://autenticacion.portaloas.udistrital.edu.co/apioas/planeacion_formulacion_mid/v1/',
     PLANES_SEGUIMIENTO_MID: 'https://autenticacion.portaloas.udistrital.edu.co/apioas/planeacion_seguimiento_mid/v1/',
     PLANES_ARBOL_MID: 'https://autenticacion.portaloas.udistrital.edu.co/apioas/planeacion_arbol_mid/v1/',

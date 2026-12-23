@@ -31,6 +31,8 @@ import { AgregarDialogComponent } from './components/plan/construir-plan/agregar
 import { FuncionamientoComponent } from './components/plan/habilitar-reporte/funcionamiento/funcionamiento.component';
 import { InversionComponent } from './components/plan/habilitar-reporte/inversion/inversion.component';
 import { TablaUnidadesComponent } from './components/plan/habilitar-reporte/tabla-unidades/tabla-unidades.component';
+import { HabilitarReporteIniciativasComponent } from './components/plan/habilitar-reporte-iniciativas/habilitar-reporte-iniciativas.component';
+import { VisualizarFechasIniciativasComponent } from './components/plan/visualizar-fechas-iniciativas/visualizar-fechas-iniciativas.component';
 import { GestionParametrosComponent } from './components/plan/gestion-parametros/gestion-parametros.component';
 import { FormParametrosComponent } from './components/plan/gestion-parametros/form-parametros/form-parametros.component';
 // import { PlanAccionComponent } from './components/plan/plan-accion/plan-accion.component';
@@ -70,6 +72,8 @@ export const DATE_FORMATS: MatDateFormats = {
     FuncionamientoComponent,
     InversionComponent,
     TablaUnidadesComponent,
+    HabilitarReporteIniciativasComponent,
+    VisualizarFechasIniciativasComponent,
     GestionParametrosComponent,
     FormParametrosComponent,
     PlanAccionComponent,
