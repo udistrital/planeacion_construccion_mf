@@ -50,7 +50,7 @@ export class TablaUnidadesComponent implements OnInit{
       },
     });
     await this.request
-      .get(environment.PLANES_FORMULACION_MID, `formulacion/unidades`)
+      .get(environment.PLANES_MID, `formulacion/get_unidades`)
       .subscribe((data: any) => {
         try {
           if (data) {

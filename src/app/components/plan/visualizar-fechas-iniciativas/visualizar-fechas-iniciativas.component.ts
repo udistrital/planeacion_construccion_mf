@@ -52,7 +52,7 @@ export class VisualizarFechasIniciativasComponent implements OnInit {
   }
 
   cargarUnidades() {
-    this.request.get(environment.PLANES_FORMULACION_MID, `formulacion/unidades`).subscribe({
+    this.request.get(environment.PLANES_MID, `formulacion/get_unidades`).subscribe({
       next: (data: DataRequest) => {
         if (data && data.Data && data.Data.length > 0) {
           this.unidades = data.Data;
